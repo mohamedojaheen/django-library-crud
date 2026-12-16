@@ -2,7 +2,7 @@
 
 **A small library catalogue with books, authors and a protected author form.**
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+[![Tests](https://github.com/mohamedojaheen/django-library-crud/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamedojaheen/django-library-crud/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
 ![Home page listing sample books](docs/home.png)
 
